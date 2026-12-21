@@ -560,3 +560,9 @@ renderer, including its About publication state and installer link.
 [`AGENTS.md`](AGENTS.md) is a sanitized mirror of the shared agent and
 contributor guidance. Edit the canonical instructions source rather than this
 mirror when changing that policy.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
